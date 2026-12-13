@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tide Ledger — a lighthouse deckbuilder</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="sea" aria-hidden="true">
+  <div class="moon"></div>
+  <div class="beam beam-a"></div>
+  <div class="beam beam-b"></div>
+  <div class="wave wave-1"></div>
+  <div class="wave wave-2"></div>
+  <div class="wave wave-3"></div>
+</div>
+<header id="topbar">
+  <div class="brand">
+    <span class="brand-mark">◐</span>
+    <div>
+      <h1>TIDE LEDGER</h1>
+      <p>a lighthouse deckbuilder</p>
+    </div>
+  </div>
+  <div id="run-stats" class="run-stats"></div>
+  <div id="relic-row" class="relic-row" title="Relics"></div>
+  <div class="top-actions">
+    <button id="btn-deck" class="ghost-btn" type="button">Deck <span id="deck-count">0</span></button>
+    <button id="btn-map" class="ghost-btn" type="button">Chart</button>
+    <button id="btn-sound" class="ghost-btn" type="button">Sound on</button>
+    <button id="btn-new" class="ghost-btn" type="button">New run</button>
+  </div>
+</header>
+<main id="stage"></main>
+<div id="toast" role="status"></div>
+<div id="overlay" hidden></div>
+<footer id="hintbar">
+  <span><kbd>1</kbd>–<kbd>7</kbd> play a card</span>
+  <span><kbd>E</kbd> end turn</span>
+  <span><kbd>M</kbd> chart</span>
+  <span><kbd>D</kbd> deck</span>
+  <span class="hint-tide">Flood turns swell attack cards · Ebb turns deepen block &amp; draw</span>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
